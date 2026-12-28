@@ -1,7 +1,7 @@
 first_lecture: 2026-09-09  # later lectures are weekly on the same day
 reading_week: 2026-10-26   # any day in that week
 
-# Lecture number: what is due (reading week doesn't count)
+# Week number: what is due (reading week doesn't count)
 deliverables:
   3: Proposal
   8: Progress Report
