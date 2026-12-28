@@ -1,6 +1,5 @@
-start_date: "2026-9-8"
-end_date: "2026-12-10"
-day: "Wed"
+first_lecture: 2026-09-09  # later lectures are weekly on the same day
+reading_week: 2026-10-26   # any day in that week
 
 # Move a line to move a lecture
 order:
@@ -11,7 +10,6 @@ order:
 - Respiratory Health
 - Influenza-Like Illness
 - Sleep
-- Reading Week
 - Neonatal Health
 - Mental Health
 - Foundation Models

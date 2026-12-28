@@ -12,9 +12,6 @@ heading: Advanced Topics in mHealth
 <div class="row">
   <div class="col-xs-12">
 <h2 id="schedule">Schedule</h2>
-<!-- Course timing -->
-{% include course_dates.html %}
-
 <table class="schedule">
   <colgroup>
    <col span="1" style="width: 13%;">
@@ -29,19 +26,30 @@ heading: Advanced Topics in mHealth
     </tr>
   </thead>
   <tbody>
-    {% for i in (0..class_date_list.size) %}
-      {% assign date = class_date_list[i] | strip %}
-      {% if date.size > 0 %}
-      {% assign title = site.data.schedule.order[i] %}
-      {% assign lecture = site.data.schedule.lectures[title] %}
+    {% assign schedule = site.data.schedule %}
+    {% assign reading_week = schedule.reading_week | date: "%V" %}
+    <!-- Dates are in seconds. Starting at noon keeps clock changes from shifting the day. -->
+    {% assign date = schedule.first_lecture | date: "%s" | plus: 43200 %}
+    {% for title in schedule.order %}
+      {% assign week = date | date: "%V" %}
+      {% if week == reading_week %}
+      <tr>
+        <td class="schedule-date">{{ date | date: "%b %-d" }}</td>
+        <td><h3>Reading Week</h3></td>
+        <td></td>
+      </tr>
+      {% assign date = date | plus: 604800 %}
+      {% endif %}
+
+      {% assign lecture = schedule.lectures[title] %}
       {% assign deliverable = nil %}
-      {% for entry in site.data.schedule.deliverables %}
+      {% for entry in schedule.deliverables %}
         {% if entry[1] == title %}{% assign deliverable = entry[0] %}{% endif %}
       {% endfor %}
 
       <tr{% if deliverable %} class="has-deliverable"{% endif %}>
         <!-- Date -->
-        <td class="schedule-date">{{ date }}</td>
+        <td class="schedule-date">{{ date | date: "%b %-d" }}</td>
 
         <!-- Content -->
         <td>
@@ -70,7 +78,7 @@ heading: Advanced Topics in mHealth
           {% if deliverable %}<a class="deliverable" href="{{ site.baseurl }}/project/#deliverables">{{ deliverable }}</a>{% endif %}
         </td>
       </tr>
-      {% endif %}
+      {% assign date = date | plus: 604800 %}
     {% endfor %}
   </tbody>
 </table>
