@@ -62,7 +62,7 @@ heading: Advanced Topics in mHealth
         <!-- Readings -->
         {% for reading in lecture.readings %}
           <li>
-            <b>{% if reading.optional %}Optional{% else %}Required{% endif %} Reading:</b> {% include citation.html paper=reading %}
+            <b>Required Reading:</b> {% include citation.html paper=reading %}
           </li>
         {% endfor %}
         </ul>

@@ -9,7 +9,6 @@ deliverables:
   13: Final Report
 
 # Lectures in order. Move a whole block to move a lecture.
-# Papers are required unless marked `optional: true`.
 lectures:
 - title: Course Introduction
   materials:
