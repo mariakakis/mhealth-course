@@ -4,18 +4,19 @@
 //
 
 // Colors
-$teal: #0b7a75;       // links, table headers
-$darkTeal: #0a4f55;   // navigation bar, headings
-$paleTeal: #e3f1f0;   // hover and selection tints
-$coral: #ff7f66;      // small accents only (too light for text)
-$borderColor: #cfdfde;
+$uoftBlue: #1e3765;      // official U of T Blue (Pantone 655)
+$boundlessBlue: #007fa3; // U of T's lighter blue, for accents
+$linkBlue: #00688a;      // slightly darker, so links are easy to read
+$paleBlue: #edf2f9;      // tints
+$coral: #ff7f66;         // heartbeat line and highlights
+$borderColor: #d3dcea;
 
 // Grays
 $black: #000;
-$darkerGray: #17292b;
-$darkGray: #2b3b3d;
-$gray: #5a6b6d;
-$lightGray: #f5f9f9;
+$darkerGray: #14213d;
+$darkGray: #2a3347;
+$gray: #56617a;
+$lightGray: #f4f6fa;
 $white: #fff;
 
 @font-face {
