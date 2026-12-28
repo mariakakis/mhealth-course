@@ -43,8 +43,8 @@
 - category: Instructor-Owned
   datasets:
     - name: Auricle
-      url: https://physionet.org/content/auricle/1.0.0/
+      url: https://physionet.org/content/auricle/
       description: Wearable cardiovascular signals including in-ear cardiac audio
     - name: mcPHASES
-      url: https://physionet.org/content/mcphases/1.0.0/
+      url: https://physionet.org/content/mcphases/
       description: Wearable and hormone data for menstrual cycle tracking
