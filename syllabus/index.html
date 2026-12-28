@@ -1,12 +1,34 @@
 ---
 layout: page
 title: Syllabus
+grades:
+- name: "Weekly Reading Summaries"
+  url: "/readings/#readings"
+  percent: 20
+- name: "In-Class Presentations"
+  url: "/readings/#present"
+  percent: 10
+- name: "In-Class Participation"
+  url: "#participate"
+  percent: 10
+- name: "Course Project: Proposal"
+  url: "/project/#deliverables"
+  percent: 10
+- name: "Course Project: Progress Report"
+  url: "/project/#deliverables"
+  percent: 20
+- name: "Course Project: Final Presentation"
+  url: "/project/#deliverables"
+  percent: 10
+- name: "Course Project: Final Report"
+  url: "/project/#deliverables"
+  percent: 20
 ---
 <div class="row">
   <div class="col-xs-12">
 <!-- Grade Breakdown -->
 <h2>Grade Breakdown</h2>
-<table style="border-collapse: collapse; width: 35%;" border="1">
+<table class="grades">
   <thead>
     <tr>
       <th>Component</th>
@@ -14,34 +36,13 @@ title: Syllabus
     </tr>
   </thead>
   <tbody>
+    {% for grade in page.grades %}
+    {% assign first = grade.url | slice: 0 %}
     <tr>
-      <td><a href="{{ site.baseurl }}/readings/#readings">Weekly Reading Summaries</a></td>
-      <td>20%</td>
+      <td><a href="{% if first == "/" %}{{ site.baseurl }}{% endif %}{{ grade.url }}">{{ grade.name }}</a></td>
+      <td><span class="grade-bar" style="width: {{ grade.percent | times: 3 }}%"></span>{{ grade.percent }}%</td>
     </tr>
-    <tr>
-      <td><a href="{{ site.baseurl }}/readings/#present">In-Class Presentations</a></td>
-      <td>10%</td>
-    </tr>
-    <tr>
-      <td><a href="#participate">In-Class Participation</a></td>
-      <td>10%</td>
-    </tr>
-        <tr>
-      <td><a href="{{ site.baseurl }}/project/#deliverables">Course Project: Proposal</a></td>
-      <td>10%</td>
-    </tr>
-    <tr>
-      <td><a href="{{ site.baseurl }}/project/#deliverables">Course Project: Progress Report</a></td>
-      <td>20%</td>
-    </tr>
-    <tr>
-      <td><a href="{{ site.baseurl }}/project/#deliverables">Course Project: Final Presentation</a></td>
-      <td>10%</td>
-    </tr>
-    <tr>
-      <td><a href="{{ site.baseurl }}/project/#deliverables">Course Project: Final Report</a></td>
-      <td>20%</td>
-    </tr>
+    {% endfor %}
   </tbody>
 </table>
   </div>
@@ -72,7 +73,7 @@ title: Syllabus
 <div class="row">
   <div class="col-xs-12">
     <h2>Academic Conduct</h2>
-    All the work you submit must be done by you (individually or within your group). Please refer to the university's <u><a href="http://www.governingcouncil.utoronto.ca/Governing_Council/policies.htm">Code of Behaviour on Academic Matters</a></u> for more information.
+    All the work you submit must be done by you (individually or within your group). Please refer to the university's <a href="http://www.governingcouncil.utoronto.ca/Governing_Council/policies.htm">Code of Behaviour on Academic Matters</a> for more information.
   </div>
 </div>
 

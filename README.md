@@ -4,6 +4,11 @@ Modify `_includes/course_dates.html`.
 - `end_date`: the last date of the term as YYYY-mm-dd
 - `on_*`: true/false of whether class meets on that weekday
 
+## Changing Course Information and Grades
+- Instructor, office hours, time, and location: `_includes/course_info.html`
+- Grade breakdown: the `grades` list at the top of `syllabus/index.html`
+- Colors: the top of `_sass/_variables.scss`
+
 ## Changing Readings
 TODO
 

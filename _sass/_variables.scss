@@ -4,19 +4,30 @@
 //
 
 // Colors
-$blue: #4183C4;
+$uoftBlue: #1e3765;      // official U of T Blue (Pantone 655)
+$boundlessBlue: #007fa3; // U of T's lighter blue, for accents
+$linkBlue: #00688a;      // slightly darker, so links are easy to read
+$paleBlue: #edf2f9;      // tints
+$coral: #ff7f66;         // heartbeat line and highlights
+$borderColor: #d3dcea;
 
 // Grays
 $black: #000;
-$darkerGray: #222;
-$darkGray: #333;
-$gray: #666;
-$lightGray: #eee;
+$darkerGray: #14213d;
+$darkGray: #2a3347;
+$gray: #56617a;
+$lightGray: #f4f6fa;
 $white: #fff;
 
 @font-face {
     font-family: "Avenir";
     src: url("fonts/Avenir-Medium.woff") format('woff');
+    font-weight: normal;
+}
+@font-face {
+    font-family: "Avenir";
+    src: url("fonts/Avenir-Heavy.woff") format('woff');
+    font-weight: bold;
 }
 @font-face {
     font-family: "AvenirHeavy";
@@ -25,7 +36,7 @@ $white: #fff;
 
 
 // Font stacks
-$avenir: Avenir, Helvetica, Arial;
+$avenir: Avenir, Helvetica, Arial, sans-serif;
 $avenirHeavy: AvenirHeavy, Helvetica, Arial;
 $helvetica: Helvetica, Arial, sans-serif;
 $helveticaNeue: "Helvetica Neue", Helvetica, Arial, sans-serif;
