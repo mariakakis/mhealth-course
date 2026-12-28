@@ -6,20 +6,18 @@ Everything is in `_data/schedule.yml`.
 | Task | What to do |
 |---|---|
 | Set the dates | Change `first_lecture` and `reading_week`. Lectures are weekly, and reading week is added for you. |
-| Move a lecture | Move its line in `order`. |
-| Drop a lecture | Delete its line in `order`. Its papers stay in the file for next time. |
-| Add a lecture | Add its title to `order`, and its materials or papers under the same title in `lectures`. |
+| Move a lecture | Move its whole block in `lectures`. |
+| Drop a lecture | Delete its block, or put `#` in front of each line to keep it for next time. |
+| Add a lecture | Copy another block in `lectures` and change its title, `materials` and `readings`. |
 | Switch a paper | Replace its `title`, `authors`, `url` and `venue`. Authors appear exactly as written, such as `Jun-Ki Min et al.` |
 | Make a paper optional | Add `optional: true` to it. |
 | Move a deadline | Change its lecture number in `deliverables`. Reading week doesn't count. |
 
 Put quotes around a title that contains a colon.
 
-If a lecture appears without its papers, check that its title is the same in `order` and `lectures`.
-
 ## Starting a New Term
 1. Set `first_lecture` and `reading_week` in `_data/schedule.yml`.
-2. Update `order`, the papers and the `deliverables` numbers.
+2. Update the `lectures` and the `deliverables` numbers.
 3. Update the course time and location in `_includes/course_info.html`.
 
 ## Changing Other Content

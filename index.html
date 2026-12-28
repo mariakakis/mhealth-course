@@ -30,7 +30,7 @@ heading: Advanced Topics in mHealth
     {% assign reading_week = schedule.reading_week | date: "%V" %}
     <!-- Dates are in seconds. Starting at noon keeps clock changes from shifting the day. -->
     {% assign date = schedule.first_lecture | date: "%s" | plus: 43200 %}
-    {% for title in schedule.order %}
+    {% for lecture in schedule.lectures %}
       {% assign week = date | date: "%V" %}
       {% if week == reading_week %}
       <tr>
@@ -41,7 +41,6 @@ heading: Advanced Topics in mHealth
       {% assign date = date | plus: 604800 %}
       {% endif %}
 
-      {% assign lecture = schedule.lectures[title] %}
       {% assign deliverable = schedule.deliverables[forloop.index] %}
 
       <tr{% if deliverable %} class="has-deliverable"{% endif %}>
@@ -50,9 +49,9 @@ heading: Advanced Topics in mHealth
 
         <!-- Content -->
         <td>
-        <h3>{{ title }}</h3>
+        <h3>{{ lecture.title }}</h3>
 
-        {% if lecture %}
+        {% if lecture.materials or lecture.readings %}
         <ul>
         <!-- Materials -->
         {% for material in lecture.materials %}
