@@ -57,7 +57,7 @@ layout: default
 
 <div class="row">
   <div class="col-xs-12">
-<h2>Schedule</h2>
+<h2 id="schedule">Schedule</h2>
 <!-- Course timing -->
 {% include course_dates.html %}
 
@@ -133,7 +133,7 @@ layout: default
 
         <!-- Project deliverables -->
         <td>
-          {{ assignment }}
+          {% if assignment != "" %}<a href="{{ site.baseurl }}/project/#deliverables">{{ assignment }}</a>{% endif %}
         </td>
       </tr>
       {% endif %}
