@@ -30,47 +30,33 @@ heading: Advanced Topics in mHealth
   </thead>
   <tbody>
     {% for i in (0..class_date_list.size) %}
-      <!-- Get the date and the corresponding lecture -->
       {% assign date = class_date_list[i] | strip %}
-      {% assign slug = site.data.lecture_config.lecture_order[i] %}
-      {% assign target_url = "/lectures/" | append: slug | append: "/" %}
-      {% assign curr_lecture = nil %}
-      {% for lecture in site.lectures %}
-        {% if lecture.url == target_url %}
-          {% assign curr_lecture = lecture %}
-          {% break %}
-        {% endif %}
-      {% endfor %}
-
       {% if date.size > 0 %}
-
-      <!-- Extract the attributes of the lecture -->
-      {% assign presentations = curr_lecture.slides %}
-      {% assign assignment = "" %}
-      {% for entry in site.data.lecture_config.assignments %}
-        {% if entry[1] == slug %}
-          {% assign assignment = entry[0] %}
-        {% endif %}
+      {% assign title = site.data.schedule.order[i] %}
+      {% assign lecture = site.data.schedule.lectures[title] %}
+      {% assign deliverable = nil %}
+      {% for entry in site.data.schedule.deliverables %}
+        {% if entry[1] == title %}{% assign deliverable = entry[0] %}{% endif %}
       {% endfor %}
 
-      <tr{% if assignment != "" %} class="has-deliverable"{% endif %}>
+      <tr{% if deliverable %} class="has-deliverable"{% endif %}>
         <!-- Date -->
         <td class="schedule-date">{{ date }}</td>
 
         <!-- Content -->
         <td>
-        <h3>{{ curr_lecture.title }}</h3>
+        <h3>{{ title }}</h3>
 
-        {% if presentations.size > 0 or curr_lecture.readings.size > 0 %}
+        {% if lecture %}
         <ul>
         <!-- Presentation slides -->
-        {% for presentation in presentations %}
+        {% for presentation in lecture.slides %}
           <li>
             <b>Presentation:</b> <a href="{{presentation.url}}">{{presentation.title}}</a>
           </li>
         {% endfor %}
         <!-- Readings -->
-        {% for reading in curr_lecture.readings %}
+        {% for reading in lecture.readings %}
           <li>
             <b>{% if reading.optional %}Optional{% else %}Required{% endif %} Reading:</b> {% include citation.html paper=reading %}
           </li>
@@ -81,7 +67,7 @@ heading: Advanced Topics in mHealth
 
         <!-- Project deliverables -->
         <td>
-          {% if assignment != "" %}<a class="deliverable" href="{{ site.baseurl }}/project/#deliverables">{{ assignment }}</a>{% endif %}
+          {% if deliverable %}<a class="deliverable" href="{{ site.baseurl }}/project/#deliverables">{{ deliverable }}</a>{% endif %}
         </td>
       </tr>
       {% endif %}

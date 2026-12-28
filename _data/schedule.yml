@@ -1,0 +1,139 @@
+start_date: "2026-9-8"
+end_date: "2026-12-10"
+day: "Wed"
+
+# Move a line to move a lecture
+order:
+- Course Introduction
+- Primer on Digital Signal Processing
+- Circulatory Vital Signs
+- Glucose
+- Respiratory Health
+- Influenza-Like Illness
+- Sleep
+- Reading Week
+- Neonatal Health
+- Mental Health
+- Foundation Models
+- Commentaries on Mobile Health
+- Project Presentations
+- Final Reports
+
+# What is due and the lecture it is due at
+deliverables:
+  Proposal: Circulatory Vital Signs
+  Progress Report: Neonatal Health
+  Final Presentation: Project Presentations
+  Final Report: Final Reports
+
+# Slides and papers for each lecture. Titles must match the ones in `order`.
+# Papers are required unless marked `optional: true`.
+lectures:
+  Course Introduction:
+    slides:
+    - title: 'Introduction to mHealth'
+      url: materials/L0-mHealth.pdf
+
+  Primer on Digital Signal Processing:
+    slides:
+    - title: 'Primer (Google Colab Notebook)'
+      url: materials/DSP_Primer.ipynb
+
+  Circulatory Vital Signs:
+    readings:
+    - title: 'hEARt: Motion-Resilient Heart Rate Monitoring with In-ear Microphones'
+      authors: Kayla-Jade Butkow et al.
+      url: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10099317
+      venue: PerCom 2023
+    - title: 'Opportunistically Detecting Signs of Hypertension on a Consumer Smartwatch'
+      authors: Paolo Di Achille et al.
+      url: https://www.nature.com/articles/s41586-026-11336-3
+      venue: Nature 2026
+
+  Glucose:
+    readings:
+    - title: 'GlucoScreen: A Smartphone-based Readerless Glucose Test Strip for Prediabetes Screening'
+      authors: Anandghan Waghmare et al.
+      url: https://dl.acm.org/doi/abs/10.1145/3580855
+      venue: IMWUT 2023
+    - title: 'Insulin resistance prediction from wearables and routine blood biomarkers'
+      authors: Ahmed A. Metwally et al.
+      url: https://www.nature.com/articles/s41586-026-10179-2
+      venue: Nature 2026
+
+  Respiratory Health:
+    readings:
+    - title: 'SymDetector: Detecting Sound-Related Respiratory Symptoms Using Smartphones'
+      authors: Xiao Sun et al.
+      url: https://dl.acm.org/doi/pdf/10.1145/2750858.2805826
+      venue: UbiComp 2014
+    - title: 'PTEase: Objective Airway Examination for Pulmonary Telemedicine Using Commodity Smartphones'
+      authors: Xiangyu Yin et al.
+      url: https://dl.acm.org/doi/abs/10.1145/3581791.3596854
+      venue: MobiSys 2023
+
+  Influenza-Like Illness:
+    readings:
+    - title: 'FluSense: A Contactless Syndromic Surveillance Platform for Influenza-Like Illness in Hospital Waiting Areas'
+      authors: Forsad Al Hossain et al.
+      url: https://dl.acm.org/doi/pdf/10.1145/3381014
+      venue: IMWUT 2020
+    - title: 'Detection of COVID-19 Using Multimodal Data From a Wearable Device: Results From the First TemPredict Study'
+      authors: Ashley E. Mason et al.
+      url: https://www.nature.com/articles/s41598-022-07314-0
+      venue: Nature Scientific Reports
+
+  Sleep:
+    readings:
+    - title: "Toss 'n' Turn: Smartphone as Sleep and Sleep Quality Detector"
+      authors: Jun-Ki Min et al.
+      url: https://dl.acm.org/doi/abs/10.1145/2556288.2557220
+      venue: CHI 2014
+    - title: 'Contactless Sleep Apnea Detection on Smartphones'
+      authors: Rajalakshmi Nandakumar et al.
+      url: https://dl.acm.org/doi/pdf/10.1145/2742647.2742674
+      venue: MobiSys 2015
+
+  Neonatal Health:
+    readings:
+    - title: 'BiliCam: Using Mobile Phones to Monitor Newborn Jaundice'
+      authors: Lilian de Greef et al.
+      url: https://dl.acm.org/doi/pdf/10.1145/2632048.2632076
+      venue: UbiComp 2014
+    - title: 'DopFone: Doppler-Based Fetal Heart Rate Estimation Using Commodity Smartphones'
+      authors: Poojita Garg et al.
+      url: https://dl.acm.org/doi/abs/10.1145/3770671
+      venue: UbiComp 2025
+
+  Mental Health:
+    readings:
+    - title: 'CrossCheck: Toward Passive Sensing and Detection of Mental Health Changes in People with Schizophrenia'
+      authors: Rui Wang et al.
+      url: https://doi.org/10.1145/2971648.2971740
+      venue: UbiComp 2016
+    - title: 'Leveraging Routine Behavior and Contextually-Filtered Features for Depression Detection among College Students'
+      authors: Xuhai Xu et al.
+      url: https://doi.org/10.1145/3351274
+      venue: IMWUT 2019
+
+  Foundation Models:
+    readings:
+    - title: 'Scaling Wearable Foundation Models'
+      authors: Girish Narayanswamy et al.
+      url: https://arxiv.org/abs/2410.13638
+      venue: ICLR 2025
+    - title: 'Wearable Foundation Models Should Go Beyond Static Encoders'
+      authors: Yu Yvonne Wu et al.
+      url: https://arxiv.org/abs/2603.19564
+      venue: arXiv 2026
+
+  Commentaries on Mobile Health:
+    readings:
+    - title: 'The Emerging Field of Mobile Health'
+      authors: Steven R. Steinhubl et al.
+      url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4748838/
+      venue: Science Translational Medicine 2015
+    - title: 'Mobile Medical Systems for Equitable Healthcare'
+      authors: Justin Chan et al.
+      url: https://www.nature.com/articles/s44222-025-00330-5
+      venue: Nature Reviews Bioengineering
