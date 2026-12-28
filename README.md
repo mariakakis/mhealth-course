@@ -1,25 +1,38 @@
-## Changing Course Dates
-Modify `_includes/course_dates.html`. 
-- `start_date`: the first date of the term as YYYY-mm-dd
-- `end_date`: the last date of the term as YYYY-mm-dd
-- `on_*`: true/false of whether class meets on that weekday
+# mHealth Course Website
 
-## Changing Course Information and Grades
+## Changing the Schedule
+Everything is in `_data/schedule.yml`.
+
+| Task | What to do |
+|---|---|
+| Set the dates | Change `first_lecture` and `reading_week`. Lectures are weekly, and reading week is added for you. |
+| Move a lecture | Move its line in `order`. |
+| Drop a lecture | Delete its line in `order`. Its papers stay in the file for next time. |
+| Add a lecture | Add its title to `order`, and its slides or papers under the same title in `lectures`. |
+| Switch a paper | Replace its `title`, `authors`, `url` and `venue`. Authors appear exactly as written, such as `Jun-Ki Min et al.` |
+| Make a paper optional | Add `optional: true` to it. |
+| Move a deadline | Change its lecture number in `deliverables`. Reading week doesn't count. |
+
+Put quotes around a title that contains a colon.
+
+If a lecture appears without its papers, check that its title is the same in `order` and `lectures`.
+
+## Starting a New Term
+1. Set `first_lecture` and `reading_week` in `_data/schedule.yml`.
+2. Update `order`, the papers and the `deliverables` numbers.
+3. Update the course time and location in `_includes/course_info.html`.
+
+## Changing Other Content
 - Instructor, office hours, time, and location: `_includes/course_info.html`
 - Grade breakdown: the `grades` list at the top of `syllabus/index.html`
+- Reading and presentation instructions: `readings/index.html`
+- Project instructions: `project/index.html`
+- Project datasets: `_data/datasets.yml`
 - Colors: the top of `_sass/_variables.scss`
 
-## Changing Readings
-TODO
-
-## Changing Assignments
-TODO
-
 ## Local Development
+1. Install [Ruby](https://www.ruby-lang.org/en/documentation/installation/) and Bundler (`gem install bundler`).
+2. Run `bundle install` in this folder.
+3. Run `bundle exec jekyll serve` and open http://127.0.0.1:4000/mhealth-course/.
 
-1. Install Ruby if not already installed (installed by default on OS X). On Windows, use http://rubyinstaller.org/. On Linux, run `sudo apt-get install ruby-full`. This should come with the gem package manager.
-2. Install Jekyll and plug-ins in one fell swoop. `gem install github-pages` (OS X users may need to `sudo gem install github-pages`) This mirrors the plug-ins used by GitHub Pages on your local machine including Jekyll, Sass, etc.
-3. Clone down your fork `git clone git@gitlab.cs.washington.edu:ubicomplab/ubicomplab.github.io.git`
-4. Serve the site and watch for markup/sass changes `bundle exec jekyll serve`
-5. View your website at http://127.0.0.1:4000/
-6. Commit any changes and push everything to the master branch of your GitHub user repository. GitHub Pages will then rebuild and serve your website.
+Changes pushed to `master` are published by GitHub Pages.
