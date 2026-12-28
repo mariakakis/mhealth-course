@@ -12,9 +12,6 @@ heading: Advanced Topics in mHealth
 <div class="row">
   <div class="col-xs-12">
 <h2 id="schedule">Schedule</h2>
-<!-- Course timing -->
-{% include course_dates.html %}
-
 <table class="schedule">
   <colgroup>
    <col span="1" style="width: 13%;">
@@ -29,58 +26,43 @@ heading: Advanced Topics in mHealth
     </tr>
   </thead>
   <tbody>
-    {% for i in (0..class_date_list.size) %}
-      <!-- Get the date and the corresponding lecture -->
-      {% assign date = class_date_list[i] | strip %}
-      {% assign slug = site.data.lecture_config.lecture_order[i] %}
-      {% assign target_url = "/lectures/" | append: slug | append: "/" %}
-      {% assign curr_lecture = nil %}
-      {% for lecture in site.lectures %}
-        {% if lecture.url == target_url %}
-          {% assign curr_lecture = lecture %}
-          {% break %}
-        {% endif %}
-      {% endfor %}
+    {% assign schedule = site.data.schedule %}
+    {% assign reading_week = schedule.reading_week | date: "%V" %}
+    <!-- Dates are in seconds. Starting at noon keeps clock changes from shifting the day. -->
+    {% assign date = schedule.first_lecture | date: "%s" | plus: 43200 %}
+    {% for lecture in schedule.lectures %}
+      {% assign week = date | date: "%V" %}
+      {% if week == reading_week %}
+      <tr>
+        <td class="schedule-date">{{ date | date: "%b %-d" }}</td>
+        <td><h3>Reading Week</h3></td>
+        <td></td>
+      </tr>
+      {% assign date = date | plus: 604800 %}
+      {% endif %}
 
-      {% if date.size > 0 %}
+      {% assign deliverable = schedule.deliverables[forloop.index] %}
 
-      <!-- Extract the attributes of the lecture -->
-      {% assign presentations = curr_lecture.slides %}
-      {% assign required_readings = curr_lecture.readings | where:"required",true %}
-      {% assign optional_readings = curr_lecture.readings | where:"required",false %}
-      {% assign assignment = "" %}
-      {% for entry in site.data.lecture_config.assignments %}
-        {% if entry[1] == slug %}
-          {% assign assignment = entry[0] %}
-        {% endif %}
-      {% endfor %}
-
-      <tr{% if assignment != "" %} class="has-deliverable"{% endif %}>
+      <tr{% if deliverable %} class="has-deliverable"{% endif %}>
         <!-- Date -->
-        <td class="schedule-date">{{ date }}</td>
+        <td class="schedule-date">{{ date | date: "%b %-d" }}</td>
 
         <!-- Content -->
         <td>
-        <h3>{{ curr_lecture.title }}</h3>
+        <h3>{{ lecture.title }}</h3>
 
-        {% if presentations.size > 0 or curr_lecture.readings.size > 0 %}
+        {% if lecture.materials or lecture.readings %}
         <ul>
-        <!-- Presentation slides -->
-        {% for presentation in presentations %}
+        <!-- Materials -->
+        {% for material in lecture.materials %}
           <li>
-            <b>Presentation:</b> <a href="{{presentation.url}}">{{presentation.title}}</a>
+            <b>Presentation:</b> <a href="{{ material.url }}">{{ material.title }}</a>
           </li>
         {% endfor %}
-        <!-- Required readings -->
-        {% for reading in required_readings %}
+        <!-- Readings -->
+        {% for reading in lecture.readings %}
           <li>
             <b>Required Reading:</b> {% include citation.html paper=reading %}
-          </li>
-        {% endfor %}
-        <!-- Optional readings -->
-        {% for reading in optional_readings %}
-          <li>
-              <b>Optional Reading:</b> {% include citation.html paper=reading %}
           </li>
         {% endfor %}
         </ul>
@@ -89,10 +71,10 @@ heading: Advanced Topics in mHealth
 
         <!-- Project deliverables -->
         <td>
-          {% if assignment != "" %}<a class="deliverable" href="{{ site.baseurl }}/project/#deliverables">{{ assignment }}</a>{% endif %}
+          {% if deliverable %}<a class="deliverable" href="{{ site.baseurl }}/project/#deliverables">{{ deliverable }}</a>{% endif %}
         </td>
       </tr>
-      {% endif %}
+      {% assign date = date | plus: 604800 %}
     {% endfor %}
   </tbody>
 </table>
