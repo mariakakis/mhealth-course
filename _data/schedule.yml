@@ -24,16 +24,16 @@ deliverables:
   12: Final Presentation
   13: Final Report
 
-# Slides and papers for each lecture. Titles must match the ones in `order`.
+# Materials and papers for each lecture. Titles must match the ones in `order`.
 # Papers are required unless marked `optional: true`.
 lectures:
   Course Introduction:
-    slides:
+    materials:
     - title: 'Introduction to mHealth'
       url: materials/L0-mHealth.pdf
 
   Primer on Digital Signal Processing:
-    slides:
+    materials:
     - title: 'Primer (Google Colab Notebook)'
       url: materials/DSP_Primer.ipynb
 

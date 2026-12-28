@@ -8,7 +8,7 @@ Everything is in `_data/schedule.yml`.
 | Set the dates | Change `first_lecture` and `reading_week`. Lectures are weekly, and reading week is added for you. |
 | Move a lecture | Move its line in `order`. |
 | Drop a lecture | Delete its line in `order`. Its papers stay in the file for next time. |
-| Add a lecture | Add its title to `order`, and its slides or papers under the same title in `lectures`. |
+| Add a lecture | Add its title to `order`, and its materials or papers under the same title in `lectures`. |
 | Switch a paper | Replace its `title`, `authors`, `url` and `venue`. Authors appear exactly as written, such as `Jun-Ki Min et al.` |
 | Make a paper optional | Add `optional: true` to it. |
 | Move a deadline | Change its lecture number in `deliverables`. Reading week doesn't count. |
