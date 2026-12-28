@@ -46,8 +46,6 @@ heading: Advanced Topics in mHealth
 
       <!-- Extract the attributes of the lecture -->
       {% assign presentations = curr_lecture.slides %}
-      {% assign required_readings = curr_lecture.readings | where:"required",true %}
-      {% assign optional_readings = curr_lecture.readings | where:"required",false %}
       {% assign assignment = "" %}
       {% for entry in site.data.lecture_config.assignments %}
         {% if entry[1] == slug %}
@@ -71,16 +69,10 @@ heading: Advanced Topics in mHealth
             <b>Presentation:</b> <a href="{{presentation.url}}">{{presentation.title}}</a>
           </li>
         {% endfor %}
-        <!-- Required readings -->
-        {% for reading in required_readings %}
+        <!-- Readings -->
+        {% for reading in curr_lecture.readings %}
           <li>
-            <b>Required Reading:</b> {% include citation.html paper=reading %}
-          </li>
-        {% endfor %}
-        <!-- Optional readings -->
-        {% for reading in optional_readings %}
-          <li>
-              <b>Optional Reading:</b> {% include citation.html paper=reading %}
+            <b>{% if reading.optional %}Optional{% else %}Required{% endif %} Reading:</b> {% include citation.html paper=reading %}
           </li>
         {% endfor %}
         </ul>
