@@ -17,12 +17,12 @@ order:
 - Project Presentations
 - Final Reports
 
-# What is due and the lecture it is due at
+# Lecture number: what is due (reading week doesn't count)
 deliverables:
-  Proposal: Circulatory Vital Signs
-  Progress Report: Neonatal Health
-  Final Presentation: Project Presentations
-  Final Report: Final Reports
+  3: Proposal
+  8: Progress Report
+  12: Final Presentation
+  13: Final Report
 
 # Slides and papers for each lecture. Titles must match the ones in `order`.
 # Papers are required unless marked `optional: true`.
