@@ -10,7 +10,7 @@ Everything is in `_data/schedule.yml`.
 | Drop a lecture | Delete its block, or put `#` in front of each line to keep it for next time. |
 | Add a lecture | Copy another block in `lectures` and change its title, `materials` and `readings`. |
 | Switch a paper | Replace its `title`, `authors`, `url` and `venue`. Authors appear exactly as written, such as `Jun-Ki Min et al.` |
-| Move a deadline | Change its lecture number in `deliverables`. Reading week doesn't count. |
+| Move a deadline | Change its week number in `deliverables`. Reading week doesn't count. |
 
 Put quotes around a title that contains a colon.
 

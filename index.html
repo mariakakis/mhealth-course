@@ -44,8 +44,11 @@ heading: Advanced Topics in mHealth
       {% assign deliverable = schedule.deliverables[forloop.index] %}
 
       <tr{% if deliverable %} class="has-deliverable"{% endif %}>
-        <!-- Date -->
-        <td class="schedule-date">{{ date | date: "%b %-d" }}</td>
+        <!-- Date and week number -->
+        <td>
+          <div class="schedule-date">{{ date | date: "%b %-d" }}</div>
+          Week {{ forloop.index }}
+        </td>
 
         <!-- Content -->
         <td>
