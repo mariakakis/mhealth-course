@@ -4,19 +4,29 @@
 //
 
 // Colors
-$blue: #4183C4;
+$teal: #0b7a75;       // links, table headers
+$darkTeal: #0a4f55;   // navigation bar, headings
+$paleTeal: #e3f1f0;   // hover and selection tints
+$coral: #ff7f66;      // small accents only (too light for text)
+$borderColor: #cfdfde;
 
 // Grays
 $black: #000;
-$darkerGray: #222;
-$darkGray: #333;
-$gray: #666;
-$lightGray: #eee;
+$darkerGray: #17292b;
+$darkGray: #2b3b3d;
+$gray: #5a6b6d;
+$lightGray: #f5f9f9;
 $white: #fff;
 
 @font-face {
     font-family: "Avenir";
     src: url("fonts/Avenir-Medium.woff") format('woff');
+    font-weight: normal;
+}
+@font-face {
+    font-family: "Avenir";
+    src: url("fonts/Avenir-Heavy.woff") format('woff');
+    font-weight: bold;
 }
 @font-face {
     font-family: "AvenirHeavy";
@@ -25,7 +35,7 @@ $white: #fff;
 
 
 // Font stacks
-$avenir: Avenir, Helvetica, Arial;
+$avenir: Avenir, Helvetica, Arial, sans-serif;
 $avenirHeavy: AvenirHeavy, Helvetica, Arial;
 $helvetica: Helvetica, Arial, sans-serif;
 $helveticaNeue: "Helvetica Neue", Helvetica, Arial, sans-serif;
