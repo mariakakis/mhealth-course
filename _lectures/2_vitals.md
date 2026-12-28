@@ -9,7 +9,7 @@ readings:
   url: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10099317
   venue: PerCom 2023
   required: true
-- title: 'Opportunistically Detecting Signs of Hypertension on a Consumer Smartwatch '
+- title: 'Opportunistically Detecting Signs of Hypertension on a Consumer Smartwatch'
   authors: [Paolo Di Achille, Lawrence Cai, Jiang Wu, Mingwu Gao, Bhavna Daryani, Jonathan Wang, Utkarsh Khanna, Ho Ko, Anupam Pathak, Mark Malhotra, Shwetak Patel, Jacqueline B. Shreibati, Stephen P. Juraschek, Pramod Rudrapatna, Matthew Thompson, Ming-Zher Poh]
   url: https://www.nature.com/articles/s41586-026-11336-3
   venue: Nature 2026
