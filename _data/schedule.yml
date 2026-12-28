@@ -44,10 +44,10 @@ lectures:
 
 - title: Respiratory Health
   readings:
-  - title: 'SymDetector: Detecting Sound-Related Respiratory Symptoms Using Smartphones'
-    authors: Xiao Sun et al.
-    url: https://dl.acm.org/doi/pdf/10.1145/2750858.2805826
-    venue: UbiComp 2014
+  - title: 'Listen2Cough: Leveraging End-to-End Deep Learning Cough Detection Model to Enhance Lung Health Assessment Using Passively Sensed Audio'
+    authors: Xuhai Xu et al.
+    url: https://doi.org/10.1145/3448124
+    venue: IMWUT 2021
   - title: 'PTEase: Objective Airway Examination for Pulmonary Telemedicine Using Commodity Smartphones'
     authors: Xiangyu Yin et al.
     url: https://dl.acm.org/doi/abs/10.1145/3581791.3596854
@@ -59,10 +59,10 @@ lectures:
     authors: Forsad Al Hossain et al.
     url: https://dl.acm.org/doi/pdf/10.1145/3381014
     venue: IMWUT 2020
-  - title: 'Detection of COVID-19 Using Multimodal Data From a Wearable Device: Results From the First TemPredict Study'
-    authors: Ashley E. Mason et al.
-    url: https://www.nature.com/articles/s41598-022-07314-0
-    venue: Nature Scientific Reports
+  - title: 'Estimating the Burden of Influenza-like Illness on Daily Activity at the Population Scale Using Commercial Wearable Sensors'
+    authors: Aziz Mezlini et al.
+    url: https://doi.org/10.1001/jamanetworkopen.2022.11958
+    venue: JAMA Network Open 2022
 
 - title: Sleep
   readings:
@@ -86,16 +86,16 @@ lectures:
     url: https://dl.acm.org/doi/abs/10.1145/3770671
     venue: UbiComp 2025
 
-- title: Mental Health
+- title: Mental Wellbeing
   readings:
   - title: 'CrossCheck: Toward Passive Sensing and Detection of Mental Health Changes in People with Schizophrenia'
     authors: Rui Wang et al.
     url: https://doi.org/10.1145/2971648.2971740
     venue: UbiComp 2016
-  - title: 'Leveraging Routine Behavior and Contextually-Filtered Features for Depression Detection among College Students'
-    authors: Xuhai Xu et al.
-    url: https://doi.org/10.1145/3351274
-    venue: IMWUT 2019
+  - title: 'Generalization and Personalization of Mobile Sensing-Based Mood Inference Models: An Analysis of College Students in Eight Countries'
+    authors: Lakmal Meegahapola et al.
+    url: https://doi.org/10.1145/3569483
+    venue: IMWUT 2022
 
 - title: Foundation Models
   readings:
