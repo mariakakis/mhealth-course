@@ -18,7 +18,7 @@ lectures:
 - title: Primer on Digital Signal Processing
   materials:
   - title: 'Primer (Google Colab Notebook)'
-    url: materials/DSP_Primer.ipynb
+    url: https://colab.research.google.com/github/mariakakis/mhealth-course/blob/master/materials/DSP_Primer.ipynb
 
 - title: Circulatory Vital Signs
   readings:
