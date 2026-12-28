@@ -2,7 +2,7 @@
 title: 'Glucose'
 # slides:
 # - title: 'Respiratory Health'
-#   url: slides/L5-RespiratoryHealth.pdf
+#   url: materials/L5-RespiratoryHealth.pdf
 readings:
 - title: 'GlucoScreen: A Smartphone-based Readerless Glucose Test Strip for Prediabetes Screening'
   authors: [Anandghan Waghmare, Farshid Salemi Parizi, Jason Hoffman, Yuntao Wang, Matthew Thompson, Shwetak Patel]

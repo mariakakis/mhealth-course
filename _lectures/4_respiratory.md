@@ -2,7 +2,7 @@
 title: 'Respiratory Health'
 # slides:
 # - title: 'Respiratory Health'
-#   url: slides/L5-RespiratoryHealth.pdf
+#   url: materials/L5-RespiratoryHealth.pdf
 readings:
 - title: 'SymDetector: Detecting Sound-Related Respiratory Symptoms Using Smartphones'
   authors: [Xiao Sun, Zongqing Lu, Wenjie Hu, Guohong Cao]

@@ -2,7 +2,7 @@
 title: 'Foundation Models'
 # slides:
 # - title: 'Just-In-Time Interventions'
-#   url: slides/L9-JITAIs.pdf
+#   url: materials/L9-JITAIs.pdf
 readings:
 - title: 'Scaling Wearable Foundation Models'
   authors: [Girish Narayanswamy, Xin Liu, Kumar Ayush, Yuzhe Yang, Xuhai Xu, Shun Liao, Jake Garrison, Shyam Tailor, Jacob Sunshine, Yun Liu, Tim Althoff, Shrikanth Narayanan, Pushmeet Kohli, Jiening Zhan, Mark Malhotra, Shwetak Patel, Samy Abdel-Ghaffar, Daniel McDuff]

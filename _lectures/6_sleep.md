@@ -2,7 +2,7 @@
 title: 'Sleep'
 # slides:
 # - title: 'Sleep'
-#   url: slides/L3-Sleep.pdf
+#   url: materials/L3-Sleep.pdf
 readings:
 - title: "Toss 'n' Turn: Smartphone as Sleep and Sleep Quality Detector"
   authors: [Jun-Ki Min, Afsaneh Doryab, Jason Wiese, Shahriyar Amini, John Zimmerman, Jason I. Hong]

@@ -2,7 +2,7 @@
 title: 'Neonatal Health'
 # slides:
 # - title: 'Cameras'
-#   url: slides/L7-Cameras.pdf
+#   url: materials/L7-Cameras.pdf
 readings:
 - title: 'BiliCam: Using Mobile Phones to Monitor Newborn Jaundice'
   authors: [Lilian de Greef, Mayank Goel, Min Joon Seo, Eric C. Larson, James W. Stout, James A. Taylor, Shwetak N. Patel]

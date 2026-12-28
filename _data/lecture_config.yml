@@ -5,14 +5,14 @@ course_dates:
 
 lecture_order:
 - 0_intro
-- 1_vitals
-- 2_glucose
-- 3_respiratory
-- 4_influenza
-- 5_sleep
-- 6_neonatal
+- 1_dsp
+- 2_vitals
+- 3_glucose
+- 4_respiratory
+- 5_influenza
+- 6_sleep
 - reading
-- 7_neurodegen
+- 7_neonatal
 - 8_mental
 - 9_foundations
 - 10_commentaries
