@@ -402,6 +402,57 @@ td ul {
 }
 
 //
+// Past projects (click to expand)
+//
+
+.past-projects {
+  margin: 1em 0;
+  border-top: 1px solid $borderColor;
+
+  details {
+    border-bottom: 1px solid $borderColor;
+  }
+
+  summary {
+    display: block;
+    position: relative;
+    padding: 12px 12px 12px 34px;
+    cursor: pointer;
+    &::-webkit-details-marker {
+      display: none;
+    }
+    &:hover {
+      background-color: $paleBlue;
+    }
+    // Arrow that turns when the project is open
+    &:before {
+      content: "";
+      position: absolute;
+      top: 19px;
+      left: 12px;
+      width: 9px;
+      height: 9px;
+      border: solid $boundlessBlue;
+      border-width: 0 2px 2px 0;
+      transform: rotate(-45deg);
+    }
+    b {
+      color: $uoftBlue;
+    }
+  }
+
+  details[open] summary:before {
+    transform: rotate(45deg);
+  }
+
+  p {
+    margin: 0;
+    padding: 0 12px 14px 34px;
+    color: $gray;
+  }
+}
+
+//
 // Footer
 //
 
